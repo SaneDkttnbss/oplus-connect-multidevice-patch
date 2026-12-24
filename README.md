@@ -6,6 +6,8 @@
 [![Target](https://img.shields.io/badge/target-O%2B%20Connect%2017.100.15-informational)](#)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+**作者**：SaneDkttnbss、DeepSeek V4.1 Flash 1214
+
 > **非官方项目 / Unofficial project**：与 OPPO、一加、真我及其关联公司无任何隶属、授权或背书关系。本项目只包含补丁脚本和补丁定义，**不包含任何 OPPO 软件二进制文件**；脚本仅在用户本机已安装的 O+ Connect `17.100.15` 上校验哈希后原地修补，且不修改账号、云端服务或付费/授权校验逻辑。请仅用于自己设备的兼容性研究，并遵守当地法律与软件许可协议；请勿重新分发修改后的 OPPO 安装文件。
 
 ## 功能
