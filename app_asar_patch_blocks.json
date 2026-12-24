@@ -1,0 +1,27 @@
+{
+  "app": "O+互联 (OPPO Connect) 17.100.15",
+  "target_file": "resources/app.asar",
+  "background_js_byte_offset": 312551,
+  "patched_app_asar_sha256": "895EA52B6787D26D6B3FFA44E15D37C8FB4483CED57DAD97D8CC0FC7A2E0A2E1",
+  "original_app_asar_sha256": "D1D68D1068956AAE81E4A973CF91577EF93A8DEB8D9C71089D54F6308D27E18E",
+  "patches": [
+    {
+      "name": "screen_synergy_missing_deviceId",
+      "absolute_offset": "0xcf5a0",
+      "length": 192,
+      "orig_base64": "Y29uc3QgdD1PYmplY3QoJC5lKSgpLG49QXQuZ2V0Q3VycmVudENvbm5lY3RlZERldmljZUluZm9MaXN0KCl8fFtdO2xldCBhPW51bGw7MT09PW4ubGVuZ3RoJiZuWzBdJiYoYT1uWzBdLmRldmljZV9pZHx8blswXS5kZXZpY2VJZHx8bnVsbCk7Y29uc3Qgbz1lLmRldmljZUlkfHxlLmRldmljZV9pZHx8bnVsbCxfPW98fHR8fGF8fG51bGw7",
+      "patched_base64": "Y29uc3QgdD1PYmplY3QoJC5lKSgpLG49QXQuZ2V0Q3VycmVudENvbm5lY3RlZERldmljZUluZm9MaXN0KCl8fFtdLHA9bi5maW5kKHg9PnguZGV2aWNlX3R5cGU9PTEwKXx8blswXSxhPXAmJihwLmRldmljZV9pZHx8cC5kZXZpY2VJZCl8fG51bGwsbz1lLmRldmljZUlkfHxlLmRldmljZV9pZHx8bnVsbCxfPW98fHR8fGF8fG51bGw7ICAg",
+      "orig_sha256": "6142f3cedf45c7fa987cf0138912d6bee0088a5bf67dc794f50ac45718954ebd",
+      "patched_sha256": "52e5338fbe2918d564ddcbca560c75c6aefdd941559ff330ddf2160727b70c0e"
+    },
+    {
+      "name": "switchStatus_missing_deviceId",
+      "absolute_offset": "0xce573",
+      "length": 179,
+      "orig_base64": "bC5sb2dnZXIuaW5mbyhFdCwic3dpdGNoU3RhdHVzIGNhbGxiYWNrICIrSlNPTi5zdHJpbmdpZnkoZSkpO2NvbnN0IHQ9ZS5kZXZpY2VJZCxhPWUuYWJpbGl0eVZlcnNpb247bC5sb2dnZXIuaW5mbyhFdCxgc3dpdGNoU3RhdHVzIGNhbGxiYWNrOiBkZXZpY2VJZDogJHt0fSwgYWJpbGl0eVZlcnNpb246ICR7YX1gKTs=",
+      "patched_base64": "Y29uc3QgdD1lLmRldmljZUlkfHxlLmRldmljZV9pZHx8KChBdC5nZXREZXZpY2VJbmZvQnlEZXZpY2VUeXBlKDEwKXx8W10pWzBdfHx7fSkuZGV2aWNlX2lkLGE9ZS5hYmlsaXR5VmVyc2lvbjtsLmxvZ2dlci5pbmZvKEV0LCJzd2l0Y2hTdGF0dXMgIit0KyIgIitKU09OLnN0cmluZ2lmeShlKSk7ICAgICAgICAgICA=",
+      "orig_sha256": "812404ce5dd057ebef7375aea5324be926b540bd1bf8519cd3257dc19592229c",
+      "patched_sha256": "e001057774cfe0190377e550fe4b9c006e82bcd055c0cef4a81d79b276dd9792"
+    }
+  ]
+}
