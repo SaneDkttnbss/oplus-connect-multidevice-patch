@@ -1,6 +1,6 @@
-# O+ Connect Multi-Device Patch (Unofficial)
+# O+ 互联多设备兼容补丁（非官方）
 
-**非官方兼容性补丁：让 OPPO 互联（O+ Connect）在 Windows 上同时连接手机 + 平板，并修复双设备在线时的屏幕协同问题。**
+**非官方兼容性补丁：面向 ColorOS 16/17 设备，让 Windows 端的 OPPO 互联（O+ Connect）支持手机 + 平板同时连接同一台 PC，并修复双设备在线时的屏幕协同问题。**
 
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-blue)](#)
 [![Target](https://img.shields.io/badge/target-O%2B%20Connect%2017.100.15-informational)](#)
@@ -97,7 +97,7 @@ OPlusConnect-MultiDevice-Patch/
 
 ## 已测试结果
 
-- 真我 GT7 手机与 OPPO Pad 6（TB375FC / ColorOS 16）同时连接同一台 PC 成功。
+- 真我 GT7（ColorOS 17.0.2.300）与联想小新 Pad Pro 12.7 2025（酷安 @游佚 的 TB375FC_ColorOS16.0.10_Ver3_261004，ColorOS 16.0.10）在 PC 端 O+ 互联 `17.100.15` 下同时连接同一台 PC 成功，互联功能正常。
 - 手机先连接、平板后连接时，两台设备均显示「已连接」，平板卡片正常出现「屏幕协同」。
 - 平板端主动开启屏幕协同（键鼠共享）成功，手机保持在线。
 - 卸载后恢复到原厂状态，再次打补丁可正常生效；两个方向均通过哈希校验。
@@ -105,7 +105,7 @@ OPlusConnect-MultiDevice-Patch/
 
 ## 限制与注意事项
 
-- **仅适配 O+ Connect 17.100.15**。客户端升级后偏移/哈希可能变化，脚本会中止而不会盲写；需要重新分析适配。
+- **仅适配 O+ Connect 17.100.15**。客户端升级后偏移/哈希可能变化，脚本会中止而不会盲写，需要重新分析适配。补丁位于 PC 端，与手机/平板系统版本无直接绑定；已在 ColorOS 17 手机 + ColorOS 16 平板组合实测，理论上也适用于两台 ColorOS 16 设备或其他 ColorOS 16/17 组合，但尚未逐一验证。
 - 设计目标是 **1 台手机 + 1 台平板** 并发；更多设备数量未做完整验证。
 - OPPO 互联更新或重装会覆盖补丁，需要重新运行 `apply.bat`。
 - 只修改 `devicespace.exe` 与 `app.asar`，不会修改系统目录、不会执行 ADB 命令。
@@ -113,7 +113,7 @@ OPlusConnect-MultiDevice-Patch/
 - 不提供任何形式的付费功能绕过、账号共享、云端鉴权修改或官方客户端下载；如官方更新改变了行为或策略，请以官方版本为准并停止使用本项目。
 - 本项目不保证适用于其他 O+ Connect 版本、其他操作系统或商业分发场景。
 
-## Related Projects
+## 相关项目
 
 以下项目与本项目解决的问题相关，但目标不同：
 
@@ -124,7 +124,7 @@ OPlusConnect-MultiDevice-Patch/
 
 ## English Summary
 
-This repository provides a Windows PowerShell patcher for **O+ Connect 17.100.15** that enables a phone and a tablet to stay connected to the same PC simultaneously, and fixes screen synergy handling when two devices are online. It edits `daemon\devicespace.exe` (two byte patches) and `resources\app.asar` (two equal-length in-place replacements after strict hash verification). No OPPO binaries are distributed. Run `apply.bat` to patch and `restore.bat` to revert. Tested on Windows 10/11 x64 with O+ Connect `17.100.15`, realme GT7 + OPPO Pad 6. Use at your own risk; not affiliated with OPPO.
+This repository provides a Windows PowerShell patcher for **O+ Connect 17.100.15** that enables a phone and a tablet to stay connected to the same PC simultaneously, and fixes screen synergy handling when two devices are online. It edits `daemon\devicespace.exe` (two byte patches) and `resources\app.asar` (two equal-length in-place replacements after strict hash verification). No OPPO binaries are distributed. Run `apply.bat` to patch and `restore.bat` to revert. Tested on Windows 11 x64 (Build 26100) with O+ Connect `17.100.15`, realme GT7 (ColorOS 17) + Lenovo Xiaoxin Pad Pro 12.7 2025 (TB375FC, ColorOS 16). Use at your own risk; not affiliated with OPPO.
 
 ## License
 
